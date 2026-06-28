@@ -1,0 +1,400 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: #003b2f;
+  color: #fff8e8;
+}
+
+.hero {
+  min-height: 720px;
+  background-image: linear-gradient(rgba(0,0,0,.22), rgba(0,0,0,.22)), url("hero.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 48px 70px;
+}
+
+.logo {
+  font-size: 48px;
+  line-height: .9;
+}
+
+.lang {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.hero-content {
+  text-align: center;
+  margin-top: 160px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  line-height: 1;
+  margin-bottom: 28px;
+  font-weight: 500;
+}
+
+.hero-content p {
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.experiences {
+  padding: 60px 8% 120px;
+  text-align: center;
+  background: #003b2f;
+}
+
+.eyebrow {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.experiences h2,
+.inspiration h2 {
+  font-size: 48px;
+  font-weight: 500;
+  margin-bottom: 35px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 65px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 480px;
+  background: #fff4dd;
+  text-align: left;
+}
+
+.card-image {
+  height: 335px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.image-one {
+  background-image: url("individuelle-reisen.jpg");
+}
+
+.image-two {
+  background-image: url("gruppenreisen.jpg");
+}
+
+.card-image h3 {
+  position: absolute;
+  left: 34px;
+  bottom: 28px;
+  font-size: 36px;
+  line-height: .95;
+  color: white;
+}
+
+.card-body {
+  min-height: 195px;
+  padding: 32px;
+  color: #00634f;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 1.45;
+}
+
+.card-body a {
+  display: block;
+  margin-top: 55px;
+  text-align: right;
+  color: #00634f;
+  text-decoration: none;
+}
+
+.inspiration {
+  padding: 20px 8% 50px;
+  text-align: center;
+  background: #003b2f;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 560px;
+  }
+
+  .nav {
+    padding: 30px;
+  }
+
+  .logo {
+    font-size: 36px;
+  }
+
+  .hero-content {
+    margin-top: 120px;
+    padding: 0 20px;
+  }
+
+  .hero-content h1,
+  .experiences h2,
+  .inspiration h2 {
+    font-size: 36px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
+.destinations {
+  background: #003b2f;
+  color: #fff8e8;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.destination {
+  position: relative;
+  min-height: 640px;
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  padding: 70px 0 70px 90px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+
+.destination::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 45, 38, 0.55);
+}
+
+.europe {
+  background-image: url("europa-bg.jpg");
+}
+
+.asia {
+  background-image: url("asien-bg.jpg");
+}
+
+.oceania {
+  background-image: url("ozeanien-bg.jpg");
+}
+
+.destination-text,
+.destination-slider {
+  position: relative;
+  z-index: 2;
+}
+
+.destination-text {
+  width: 310px;
+}
+
+.dot {
+  display: block;
+  width: 10px;
+  height: 10px;
+  background: #fff8e8;
+  border-radius: 50%;
+  margin-bottom: 25px;
+}
+
+.destination-text h2 {
+  font-size: 58px;
+  font-weight: 400;
+  margin-bottom: 22px;
+}
+
+.destination-text p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.destination-slider {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+.destination-slider article {
+  width: 310px;
+}
+
+.destination-slider article:first-child {
+  width: 340px;
+}
+
+.destination-slider h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.destination-slider img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.destination-slider article:first-child img {
+  height: 470px;
+}
+
+@media (max-width: 900px) {
+  .destination {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 60px 25px;
+  }
+
+  .destination-text {
+    width: 100%;
+  }
+
+  .destination-slider {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .destination-text h2 {
+    font-size: 44px;
+  }
+}
+.destinations {
+  background: #003b2f;
+  color: #fff8e8;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.destination {
+  position: relative;
+  min-height: 640px;
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  padding: 70px 0 70px 90px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+
+.destination::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 45, 38, 0.55);
+}
+
+.europe {
+  background-image: url("europa-bg.jpg");
+}
+
+.asia {
+  background-image: url("asien-bg.jpg");
+}
+
+.oceania {
+  background-image: url("ozeanien-bg.jpg");
+}
+
+.destination-text,
+.destination-slider {
+  position: relative;
+  z-index: 2;
+}
+
+.destination-text {
+  width: 310px;
+}
+
+.dot {
+  display: block;
+  width: 10px;
+  height: 10px;
+  background: #fff8e8;
+  border-radius: 50%;
+  margin-bottom: 25px;
+}
+
+.destination-text h2 {
+  font-size: 58px;
+  font-weight: 400;
+  margin-bottom: 22px;
+}
+
+.destination-text p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.destination-slider {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+.destination-slider article {
+  width: 310px;
+}
+
+.destination-slider article:first-child {
+  width: 340px;
+}
+
+.destination-slider h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.destination-slider img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.destination-slider article:first-child img {
+  height: 470px;
+}
+
+@media (max-width: 900px) {
+  .destination {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 60px 25px;
+  }
+
+  .destination-text {
+    width: 100%;
+  }
+
+  .destination-slider {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .destination-text h2 {
+    font-size: 44px;
+  }
+}
