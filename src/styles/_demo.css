@@ -1,0 +1,489 @@
+/* =====================================================================
+   DEMO PAGE — Scroll-Varianten & Bild-Slideshows
+   ===================================================================== */
+
+/* ── Page Layout ── */
+.demo-page {
+  background: #0a1f18;
+  color: var(--color-text);
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.demo-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: rgba(10, 31, 24, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.demo-back {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.demo-back:hover { opacity: 0.8; }
+
+.demo-nav-links { display: flex; gap: 24px; }
+.demo-nav-links a {
+  color: var(--color-text);
+  text-decoration: none;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+.demo-nav-links a:hover { opacity: 1; }
+
+/* ── Section Headers ── */
+.demo-section-header {
+  text-align: center;
+  padding: 80px 20px 50px;
+}
+.demo-section-header h2 {
+  font-size: 42px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+.demo-section-header p {
+  font-size: 18px;
+  opacity: 0.65;
+}
+
+/* ── Demo Blocks ── */
+.demo-block {
+  max-width: 1200px;
+  margin: 0 auto 80px;
+  padding: 0 24px;
+}
+.demo-block > h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.demo-block > p {
+  font-size: 15px;
+  opacity: 0.6;
+  margin-bottom: 24px;
+}
+.demo-block h4 {
+  font-size: 18px;
+  color: var(--color-accent);
+  margin: 24px 0 12px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--color-accent);
+  color: #1a1a1a;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
+
+/* =====================================================================
+   A — CSS SCROLL SNAP
+   ===================================================================== */
+.snap-container {
+  height: 400px;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+.snap-panel {
+  height: 400px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.snap-label {
+  font-size: 32px;
+  font-weight: 700;
+}
+.snap-panel p {
+  font-size: 18px;
+  opacity: 0.7;
+}
+
+
+/* =====================================================================
+   B — FADE-IN ON SCROLL
+   ===================================================================== */
+.fade-scroll-area {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.fade-panel {
+  min-height: 260px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-panel.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+.fade-number {
+  font-size: 72px;
+  font-weight: 800;
+  opacity: 0.15;
+}
+.fade-panel h4 {
+  font-size: 28px;
+  color: #fff;
+  margin: 8px 0;
+}
+.fade-panel p {
+  font-size: 16px;
+  opacity: 0.7;
+}
+
+
+/* =====================================================================
+   C — PARALLAX
+   ===================================================================== */
+.parallax-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.parallax-panel {
+  height: 360px;
+  border-radius: 16px;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.parallax-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 30, 20, 0.55);
+}
+.parallax-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 20px;
+}
+.parallax-content h4 {
+  font-size: 36px;
+  font-weight: 500;
+  color: #fff;
+  margin-bottom: 10px;
+}
+.parallax-content p {
+  font-size: 16px;
+  max-width: 500px;
+  opacity: 0.85;
+}
+
+
+/* =====================================================================
+   1 — KLASSISCHER CAROUSEL
+   ===================================================================== */
+.carousel { margin-bottom: 32px; }
+.carousel-stage {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.carousel-track {
+  flex: 1;
+  position: relative;
+  height: 320px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.carousel-track img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.carousel-track img.active {
+  opacity: 1;
+}
+.carousel-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.3);
+  background: rgba(0,0,0,0.4);
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+.carousel-btn:hover { background: rgba(0,0,0,0.7); }
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.carousel-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.3);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.carousel-dots span.active { background: var(--color-accent); }
+
+.carousel-caption {
+  text-align: center;
+  margin-top: 8px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+
+/* =====================================================================
+   2 — AUTO-FADE SLIDESHOW
+   ===================================================================== */
+.fade-slideshow { margin-bottom: 32px; }
+.fade-stage {
+  position: relative;
+  height: 320px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.fade-stage img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+.fade-stage img.visible {
+  opacity: 1;
+}
+.fade-progress {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  z-index: 2;
+}
+.fade-bar {
+  width: 40px;
+  height: 3px;
+  border-radius: 3px;
+  background: rgba(255,255,255,0.3);
+  overflow: hidden;
+}
+.fade-bar.active {
+  background: var(--color-accent);
+}
+
+
+/* =====================================================================
+   3 — 3D COVERFLOW
+   ===================================================================== */
+.coverflow { margin-bottom: 32px; }
+.coverflow-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  perspective: 900px;
+  height: 340px;
+}
+.coverflow-stage img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.5s ease;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+.coverflow-stage img.cf-center {
+  transform: scale(1.1) translateZ(0);
+  z-index: 3;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+  border: 2px solid var(--color-accent);
+}
+.coverflow-stage img.cf-left {
+  transform: rotateY(30deg) scale(0.8) translateX(-40px);
+  z-index: 1;
+  opacity: 0.7;
+}
+.coverflow-stage img.cf-right {
+  transform: rotateY(-30deg) scale(0.8) translateX(40px);
+  z-index: 1;
+  opacity: 0.7;
+}
+
+
+/* =====================================================================
+   4 — FILMSTREIFEN (AUTO-SCROLL)
+   ===================================================================== */
+.filmstrip { margin-bottom: 32px; }
+.filmstrip-track {
+  overflow: hidden;
+  border-radius: 12px;
+}
+.filmstrip-inner {
+  display: flex;
+  gap: 12px;
+  animation: filmstripScroll 14s linear infinite;
+  width: max-content;
+}
+.filmstrip-inner img {
+  width: 380px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+@keyframes filmstripScroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+
+/* =====================================================================
+   5 — KEN BURNS EFFEKT
+   ===================================================================== */
+.kenburns-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.kenburns-card {
+  flex: 1 1 300px;
+  text-align: center;
+}
+.kenburns-card span {
+  display: block;
+  margin-top: 12px;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+.kenburns-image {
+  height: 300px;
+  border-radius: 12px;
+  background-size: 120%;
+  background-position: center;
+  animation: kenburns 8s ease-in-out infinite alternate;
+  overflow: hidden;
+}
+@keyframes kenburns {
+  0%   { background-size: 120%; background-position: center; }
+  100% { background-size: 150%; background-position: 20% 30%; }
+}
+
+
+/* =====================================================================
+   6 — THUMBNAIL-LEISTE + PREVIEW
+   ===================================================================== */
+.gallery { margin-bottom: 32px; }
+.gallery-preview {
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+.gallery-preview img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+.gallery-thumbs {
+  display: flex;
+  gap: 10px;
+}
+.gallery-thumbs img {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: all 0.25s;
+  border: 2px solid transparent;
+}
+.gallery-thumbs img:hover { opacity: 0.8; }
+.gallery-thumbs img.active {
+  opacity: 1;
+  border-color: var(--color-accent);
+}
+
+
+/* ── Footer ── */
+.demo-footer {
+  text-align: center;
+  padding: 60px 20px;
+}
+.demo-footer a {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 18px;
+}
+.demo-footer a:hover { opacity: 0.8; }
+
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .demo-nav { flex-direction: column; gap: 12px; }
+  .demo-section-header h2 { font-size: 28px; }
+  .demo-block > h3 { font-size: 20px; }
+  .snap-container { height: 300px; }
+  .snap-panel { height: 300px; }
+  .carousel-track { height: 220px; }
+  .fade-stage { height: 220px; }
+  .coverflow-stage {
+    height: 240px;
+    gap: 10px;
+  }
+  .coverflow-stage img {
+    width: 180px;
+    height: 180px;
+  }
+  .coverflow-stage img.cf-left  { transform: rotateY(25deg) scale(0.7) translateX(-20px); }
+  .coverflow-stage img.cf-right { transform: rotateY(-25deg) scale(0.7) translateX(20px); }
+  .filmstrip-inner img { width: 260px; height: 180px; }
+  .kenburns-image { height: 220px; }
+  .gallery-preview img { height: 240px; }
+  .gallery-thumbs img { width: 80px; height: 56px; }
+  .parallax-panel {
+    background-attachment: scroll; /* fallback für mobile */
+  }
+}

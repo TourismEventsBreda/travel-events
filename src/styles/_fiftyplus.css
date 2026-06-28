@@ -1,0 +1,235 @@
+/* =====================================================================
+   50+ VERSION — Barrierefreiheit & Lesbarkeit für Zielgruppe 50–75
+   Alle Overrides greifen unter .fiftyplus-page
+   ===================================================================== */
+
+.fiftyplus-page {
+  /* ── Globale Anpassungen ── */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 19px;
+  line-height: 1.65;
+}
+
+/* ── Reduzierte Animationen ── */
+.fiftyplus-page *,
+.fiftyplus-page *::before,
+.fiftyplus-page *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.2s !important;
+}
+
+/* ── Fokus immer sichtbar ── */
+.fiftyplus-page :focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* ═════════════════════════════════════════════════════════════════════
+   NAVIGATION
+   ═════════════════════════════════════════════════════════════════════ */
+.fiftyplus-page .nav {
+  padding: 40px 56px;
+}
+.fiftyplus-page .logo {
+  font-size: 56px;
+  line-height: 1;
+}
+.fiftyplus-page .lang {
+  font-size: 22px;
+  padding: 8px 16px;
+}
+
+
+/* ═════════════════════════════════════════════════════════════════════
+   HERO
+   ═════════════════════════════════════════════════════════════════════ */
+.fiftyplus-page .hero-area {
+  min-height: 600px;
+  height: auto;
+  padding-bottom: 80px;
+}
+
+.fiftyplus-page .hero-text {
+  margin-top: 120px;
+  padding: 0 40px;
+}
+
+.fiftyplus-page .hero-text h1 {
+  font-size: 64px;
+  line-height: 1.15;
+  margin-bottom: 36px;
+  font-weight: 600;
+}
+
+.fiftyplus-page .hero-text p {
+  font-size: 24px;
+  line-height: 1.55;
+  max-width: 900px;
+}
+
+
+/* ═════════════════════════════════════════════════════════════════════
+   DESTINATIONS-HEADING
+   ═════════════════════════════════════════════════════════════════════ */
+.fiftyplus-page .destinations-heading {
+  padding: 70px 20px 110px;
+}
+
+.fiftyplus-page .destinations-heading h2 {
+  font-size: 62px;
+  font-weight: 600;
+}
+
+
+/* ═════════════════════════════════════════════════════════════════════
+   DESTINATIONS
+   ═════════════════════════════════════════════════════════════════════ */
+.fiftyplus-page .destination {
+  min-height: 500px;
+  padding: 80px 60px;
+  gap: 60px;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.fiftyplus-page .destination-text {
+  width: 100%;
+  max-width: 700px;
+}
+
+.fiftyplus-page .dot {
+  width: 14px;
+  height: 14px;
+  margin-bottom: 30px;
+}
+
+.fiftyplus-page .destination-text h2 {
+  font-size: 68px;
+  font-weight: 600;
+  margin-bottom: 28px;
+}
+
+.fiftyplus-page .destination-text p {
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+.fiftyplus-page .destination-slider {
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.fiftyplus-page .destination-slider article {
+  width: 380px;
+}
+
+.fiftyplus-page .destination-slider article:first-child {
+  width: 400px;
+}
+
+.fiftyplus-page .destination-slider h3 {
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.fiftyplus-page .destination-slider img {
+  height: 480px;
+}
+
+
+/* ═════════════════════════════════════════════════════════════════════
+   EXPERIENCES / CARDS
+   ═════════════════════════════════════════════════════════════════════ */
+.fiftyplus-page .experiences {
+  padding: 80px 6% 140px;
+}
+
+.fiftyplus-page .eyebrow {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.fiftyplus-page .experiences h2 {
+  font-size: 56px;
+  margin-bottom: 50px;
+}
+
+.fiftyplus-page .cards {
+  gap: 50px;
+}
+
+.fiftyplus-page .card {
+  width: 540px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.fiftyplus-page .card-image {
+  height: 400px;
+}
+
+.fiftyplus-page .card-image h3 {
+  left: 40px;
+  bottom: 34px;
+  font-size: 42px;
+  line-height: 1.1;
+}
+
+.fiftyplus-page .card-body {
+  min-height: 220px;
+  padding: 40px;
+  font-size: 22px;
+  line-height: 1.55;
+}
+
+.fiftyplus-page .card-body a {
+  margin-top: 40px;
+  font-size: 20px;
+  padding: 6px 0;
+  display: inline-block;
+}
+
+
+/* ═════════════════════════════════════════════════════════════════════
+   FOOTER
+   ═════════════════════════════════════════════════════════════════════ */
+.fiftyplus-page .app-footer {
+  padding: 40px 30px;
+  font-size: 17px;
+  opacity: 0.75;
+}
+
+
+/* ═════════════════════════════════════════════════════════════════════
+   RESPONSIVE (ab 50+ eher größere Screens, aber für Tablets)
+   ═════════════════════════════════════════════════════════════════════ */
+@media (max-width: 900px) {
+  .fiftyplus-page .nav {
+    padding: 30px;
+  }
+  .fiftyplus-page .logo {
+    font-size: 40px;
+  }
+  .fiftyplus-page .hero-text h1 {
+    font-size: 44px;
+  }
+  .fiftyplus-page .hero-text p {
+    font-size: 20px;
+  }
+  .fiftyplus-page .destinations-heading h2 {
+    font-size: 42px;
+  }
+  .fiftyplus-page .destination-text h2 {
+    font-size: 48px;
+  }
+  .fiftyplus-page .destination-slider article,
+  .fiftyplus-page .destination-slider article:first-child {
+    width: 100%;
+  }
+  .fiftyplus-page .card {
+    width: 100%;
+  }
+  .fiftyplus-page .experiences h2 {
+    font-size: 40px;
+  }
+}

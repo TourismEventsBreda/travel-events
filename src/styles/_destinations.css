@@ -1,3 +1,27 @@
+/* ===== Überblend-Bereich: Hero → Destinationen ===== */
+.destinations-heading {
+  background: var(--color-bg);
+  text-align: center;
+  padding: 60px 20px 100px;
+}
+
+.destinations-heading h2 {
+  font-size: 52px;
+  font-weight: 400;
+  color: var(--color-accent);
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 768px) {
+  .destinations-heading {
+    padding: 40px 20px 70px;
+  }
+  .destinations-heading h2 {
+    font-size: 34px;
+  }
+}
+
+/* ===== Destinations ===== */
 .destinations {
   padding-bottom: 0;
 }

@@ -1,12 +1,17 @@
 <template>
-  <section
-    class="hero"
-    :style="{ backgroundImage: `linear-gradient(rgba(0,0,0,.22), rgba(0,0,0,.22)), url(${bgImage})` }"
-  >
-    <SiteNav :logo="siteData.logo" :langLabel="siteData.langLabel" />
-    <div class="hero-content">
-      <h1>{{ title }}</h1>
-      <p>{{ text }}</p>
+  <!-- ===== Bereich: Hero (Hintergrundbild + alle Inhalte darauf) ===== -->
+  <section class="hero-area">
+    <div
+      class="hero-bg"
+      :style="{ backgroundImage: `url(${bgImage})` }"
+    ></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-foreground">
+      <SiteNav :logo="siteData.logo" :langLabel="siteData.langLabel" />
+      <div class="hero-text">
+        <h1>{{ title }}</h1>
+        <p>{{ text }}</p>
+      </div>
     </div>
   </section>
 </template>

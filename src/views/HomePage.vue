@@ -7,6 +7,11 @@
       :siteData="site"
     />
 
+    <!-- ===== Überblend-Bereich: Hero → Destinationen ===== -->
+    <section class="destinations-heading">
+      <h2>Unsere Destinationen</h2>
+    </section>
+
     <DestinationsSection
       :destinations="destinations"
     />
