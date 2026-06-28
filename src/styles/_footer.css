@@ -1,0 +1,7 @@
+.app-footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+  opacity: 0.6;
+  border-top: 1px solid rgba(255, 248, 232, 0.1);
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "europa",
+    "name": "Europa",
+    "bgImage": "europa-bg.jpg",
+    "description": "Entdecken Sie die noch verborgenen Schätze Europas, abseits der Touristenpfade – von malerischen Altstädten bis hin zu kulturellen Highlights.",
+    "items": [
+      { "title": "Breda, Niederlande", "image": "breda.jpg" },
+      { "title": "Ludwigsburg, Deutschland", "image": "ludwigsburg.jpg" }
+    ]
+  },
+  {
+    "id": "asien",
+    "name": "Asien",
+    "bgImage": "asien-bg.jpg",
+    "description": "Ein Kontinent der Gegensätze: Asien bietet alles – von uralten Traditionen bis hin zu atemberaubenden Naturwundern.",
+    "items": [
+      { "title": "Sumatra, Indonesien", "image": "sumatra.jpg" },
+      { "title": "Nationalpark Phong Nha-Ke Bang, Vietnam", "image": "vietnam.jpg" }
+    ]
+  },
+  {
+    "id": "ozeanien",
+    "name": "Ozeanien",
+    "bgImage": "ozeanien-bg.jpg",
+    "description": "Ozeaniens entspannte Atmosphäre und unberührte Natur laden dazu ein, die Seele baumeln zu lassen und Neues zu entdecken.",
+    "items": [
+      { "title": "Fiordland National Park, Neuseeland", "image": "fiordland.jpg" },
+      { "title": "Rundreise Süd- & Nordinsel", "image": "leuchtturm.jpg" }
+    ]
+  }
+]

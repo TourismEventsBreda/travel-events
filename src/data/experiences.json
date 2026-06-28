@@ -1,0 +1,16 @@
+[
+  {
+    "id": "individuelle",
+    "title": ["Individuelle", "Reisen"],
+    "image": "individuelle-reisen.jpg",
+    "description": "Ihre ganz persönliche Reise – individuell geplant, einzigartig erlebt.",
+    "link": "/fit"
+  },
+  {
+    "id": "gruppen",
+    "title": "Gruppenreisen",
+    "image": "gruppenreisen.jpg",
+    "description": "Gruppenreisen voller Abenteuer, Teamgeist und gemeinsamer Highlights.",
+    "link": "#gruppen"
+  }
+]

@@ -1,0 +1,84 @@
+.experiences {
+  padding: 60px 8% 120px;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.experiences h2,
+.inspiration h2 {
+  font-size: 48px;
+  font-weight: 500;
+  margin-bottom: 35px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 65px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 480px;
+  background: var(--color-card-bg);
+  text-align: left;
+}
+
+.card-image {
+  height: 335px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.card-image h3 {
+  position: absolute;
+  left: 34px;
+  bottom: 28px;
+  font-size: 36px;
+  line-height: 0.95;
+  color: white;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.card-body {
+  min-height: 195px;
+  padding: 32px;
+  color: var(--color-card-text);
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 1.45;
+}
+
+.card-body a {
+  display: block;
+  margin-top: 55px;
+  text-align: right;
+  color: var(--color-card-text);
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.card-body a:hover {
+  opacity: 0.7;
+}
+
+.inspiration {
+  padding: 20px 8% 50px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .experiences h2,
+  .inspiration h2 {
+    font-size: 36px;
+  }
+  .card {
+    width: 100%;
+  }
+}

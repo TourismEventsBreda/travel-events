@@ -1,0 +1,20 @@
+{
+  "siteName": "Tourismus Events Breda",
+  "logo": ["Tourismus", "Events", "Breda"],
+  "langLabel": "EN/DE/NL",
+  "hero": {
+    "title": "Reisen, die begeistern.",
+    "text": "Jede Reise beginnt mit einer Idee. Wir verwandeln sie in besondere Erlebnisse – ob lebendige Städte, malerische Küsten, beeindruckende Natur oder kulturelle Highlights. Den Anfang machen unsere Lieblingsziele ganz in der Nähe. Lust zum stöbern?"
+  },
+  "experiences": {
+    "eyebrow": "Entdecken Sie, was möglich ist",
+    "title": "Unsere maßgeschneiderten Erlebnisse für Sie"
+  },
+  "inspiration": {
+    "eyebrow": "Unglaubliche Destinationen",
+    "title": "Inspiration für Ihre nächste Reise"
+  },
+  "footer": {
+    "text": "© 2026 Tourismus Events Breda"
+  }
+}

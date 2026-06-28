@@ -1,0 +1,245 @@
+.fit-page {
+  min-height: 100vh;
+}
+
+/* ── Features ── */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 8% 80px;
+  flex-wrap: wrap;
+}
+
+.feature {
+  text-align: center;
+  width: 250px;
+}
+
+.feature .icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.feature h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+/* ── Process ── */
+.process {
+  padding: 40px 8% 100px;
+  text-align: center;
+}
+
+.process h2 {
+  font-size: 42px;
+  font-weight: 500;
+  margin-bottom: 50px;
+}
+
+.steps {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.step {
+  flex: 1 1 220px;
+  max-width: 260px;
+  text-align: left;
+}
+
+.step-number {
+  display: block;
+  font-size: 64px;
+  font-weight: bold;
+  color: var(--color-text);
+  opacity: 0.25;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.step h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.step p {
+  font-size: 15px;
+  line-height: 1.6;
+  opacity: 0.82;
+}
+
+/* ── Examples ── */
+.examples {
+  padding: 40px 8% 100px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.examples h2 {
+  font-size: 42px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.examples-subtitle {
+  font-size: 18px;
+  opacity: 0.75;
+  margin-bottom: 45px;
+}
+
+.trip-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.trip-card {
+  flex: 1 1 320px;
+  max-width: 380px;
+  background: var(--color-card-bg);
+  color: var(--color-card-text);
+  text-align: left;
+  overflow: hidden;
+}
+
+.trip-card-image {
+  height: 240px;
+  background-size: cover;
+  background-position: center;
+}
+
+.trip-card-body {
+  padding: 24px 28px 30px;
+}
+
+.trip-card-body .days {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.6;
+  margin-bottom: 6px;
+}
+
+.trip-card-body h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.trip-card-body p {
+  font-size: 15px;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+/* ── Testimonials ── */
+.testimonials {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 42px;
+  font-weight: 500;
+  margin-bottom: 50px;
+}
+
+.quotes {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.quote {
+  flex: 1 1 350px;
+  text-align: left;
+  border-left: 3px solid var(--color-text);
+  padding-left: 28px;
+}
+
+.quote p {
+  font-size: 18px;
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 16px;
+}
+
+.quote-author {
+  font-size: 14px;
+  opacity: 0.65;
+  font-style: normal;
+}
+
+/* ── CTA ── */
+.cta-section {
+  text-align: center;
+  padding: 80px 8% 120px;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.cta-section h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.cta-section p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  opacity: 0.85;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--color-text);
+  color: var(--color-bg);
+  padding: 14px 40px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: opacity 0.2s;
+  cursor: pointer;
+  border: none;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .process h2,
+  .examples h2,
+  .testimonials h2,
+  .cta-section h2 {
+    font-size: 32px;
+  }
+  .step {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+  .trip-card {
+    max-width: 100%;
+  }
+  .quote {
+    flex: 1 1 100%;
+  }
+}

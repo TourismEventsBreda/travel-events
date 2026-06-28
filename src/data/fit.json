@@ -1,0 +1,42 @@
+{
+  "pageTitle": "FIT – Individuelle Reisen",
+  "hero": {
+    "title": "Individuelle Reisen",
+    "text": "Maßgeschneiderte Reiseerlebnisse, ganz nach Ihren Wünschen. Wir planen jede Reise so einzigartig wie Sie selbst – von der ersten Idee bis zur letzten Etappe."
+  },
+  "features": [
+    { "icon": "🌍", "title": "Weltweit", "text": "Reiseziele auf allen Kontinenten" },
+    { "icon": "📋", "title": "Persönlich", "text": "Ihr eigener Reiseplan – kein Katalog" },
+    { "icon": "🎯", "title": "Flexibel", "text": "Änderungen jederzeit möglich" }
+  ],
+  "process": {
+    "title": "So entsteht Ihre Traumreise",
+    "steps": [
+      { "number": "01", "title": "Wunschgespräch", "text": "Erzählen Sie uns von Ihren Reiseträumen. Gemeinsam finden wir heraus, was Sie wirklich begeistert." },
+      { "number": "02", "title": "Massgeschneidertes Angebot", "text": "Wir stellen Ihre Reise zusammen – mit ausgewählten Unterkünften, Aktivitäten und Routen." },
+      { "number": "03", "title": "Feinschliff & Buchung", "text": "Sie prüfen den Entwurf. Wir passen jedes Detail an, bis alles perfekt sitzt." },
+      { "number": "04", "title": "Sorglos verreisen", "text": "Alle Unterlagen in der Hand – und wir sind während Ihrer Reise für Sie erreichbar." }
+    ]
+  },
+  "examples": {
+    "title": "Beliebte Reiseideen",
+    "subtitle": "Lassen Sie sich inspirieren – jedes Beispiel ist ein Ausgangspunkt für Ihre eigene Reise.",
+    "trips": [
+      { "title": "Italien mit allen Sinnen", "image": "europa-bg.jpg", "days": "10 Tage", "text": "Toskana, Cinque Terre und Amalfiküste – mit privaten Kochkursen und Weingütern." },
+      { "title": "Neuseeland-Highlights", "image": "fiordland.jpg", "days": "18 Tage", "text": "Nord- und Südinsel im Mietwagen. Fjorde, Vulkane und Maori-Kultur hautnah." },
+      { "title": "Vietnam von Nord nach Süd", "image": "vietnam.jpg", "days": "14 Tage", "text": "Hanoi, Halong-Bucht, Hoi An und Mekong-Delta – eine Reise voller Kontraste." }
+    ]
+  },
+  "testimonials": {
+    "title": "Was unsere Gäste sagen",
+    "quotes": [
+      { "text": "Unsere Hochzeitsreise war einfach magisch. Jedes Detail sass, und wir konnten völlig entspannt geniessen.", "author": "Sabine & Markus, Bern" },
+      { "text": "Ich reise viel, aber so eine durchdachte Reiseroute hatte ich noch nie. Das Team hat meine Vorlieben perfekt getroffen.", "author": "Thomas K., Hamburg" }
+    ]
+  },
+  "cta": {
+    "title": "Bereit für Ihre Traumreise?",
+    "text": "Kontaktieren Sie uns für ein persönliches Beratungsgespräch.",
+    "button": "Jetzt anfragen"
+  }
+}
