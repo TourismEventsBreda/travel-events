@@ -1,6 +1,7 @@
 <template>
   <div
     class="destination"
+    :class="{ 'destination--last': isLast }"
     :style="{ backgroundImage: `url(${destination.bgImage})` }"
   >
     <div class="destination-text">
@@ -19,6 +20,7 @@
 
 <script setup>
 defineProps({
-  destination: { type: Object, required: true }
+  destination: { type: Object, required: true },
+  isLast: { type: Boolean, default: false }
 })
 </script>

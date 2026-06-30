@@ -1,22 +1,37 @@
-/* ===== Überblend-Bereich: Hero → Destinationen ===== */
-.destinations-heading {
-  background: var(--color-bg);
-  text-align: center;
-  padding: 60px 20px 100px;
+/* ===== Destinations Wrapper ===== */
+.destinations-wrapper {
+  position: relative;
 }
 
-.destinations-heading h2 {
+/* ===== Sticky Heading ===== */
+.destinations-heading-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  text-align: center;
+  padding: 40px 20px 24px;
+  margin-bottom: -116px;
+  background: linear-gradient(
+    to bottom,
+    var(--color-bg) 0%,
+    var(--color-bg) 65%,
+    rgba(0, 59, 47, 0) 100%
+  );
+  pointer-events: none;
+}
+
+.destinations-heading-sticky h2 {
   font-size: 52px;
   font-weight: 400;
-  color: var(--color-accent);
+  color: var(--color-text);
   letter-spacing: 0.02em;
 }
 
 @media (max-width: 768px) {
-  .destinations-heading {
-    padding: 40px 20px 70px;
+  .destinations-heading-sticky {
+    padding: 32px 20px 20px;
   }
-  .destinations-heading h2 {
+  .destinations-heading-sticky h2 {
     font-size: 34px;
   }
 }
@@ -28,14 +43,22 @@
 
 .destination {
   position: relative;
-  min-height: 640px;
+  min-height: 100vh;
   display: flex;
   align-items: center;
   gap: 70px;
-  padding: 70px 0 70px 90px;
+  padding: 140px 0 70px 90px;
   overflow: hidden;
   background-size: cover;
   background-position: center;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+/* Letzte Destination: kein Snap, danach normales Scrollen */
+.destination--last {
+  scroll-snap-align: none;
+  scroll-snap-stop: normal;
 }
 
 .destination::before {
