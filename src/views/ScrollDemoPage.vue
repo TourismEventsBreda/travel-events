@@ -1,5 +1,6 @@
 <template>
   <div class="demo-page">
+    <SiteNav :logo="site.logo" :langLabel="site.langLabel" />
 
     <!-- ===== NAV ===== -->
     <nav class="demo-nav">
@@ -232,7 +233,9 @@
 
 <script setup>
 import { ref, reactive, onMounted, onUnmounted } from 'vue'
+import site from '../data/site.json'
 import destinations from '../data/destinations.json'
+import SiteNav from '../components/SiteNav.vue'
 
 // ── Carousel State ──
 const carouselIndex = reactive({})

@@ -5,8 +5,9 @@
     "bgImage": "europa-bg.jpg",
     "description": "Entdecken Sie die noch verborgenen Schätze Europas, abseits der Touristenpfade – von malerischen Altstädten bis hin zu kulturellen Highlights.",
     "items": [
-      { "title": "Breda, Niederlande", "image": "breda.jpg" },
-      { "title": "Ludwigsburg, Deutschland", "image": "ludwigsburg.jpg" }
+      { "title": "Breda, Niederlande", "image": "breda.jpg", "slug": "breda-niederlande", "region": "Europa" },
+      { "title": "Ludwigsburg, Deutschland", "image": "ludwigsburg.jpg", "slug": "ludwigsburg-deutschland", "region": "Europa" },
+      { "title": "Bodensee, Deutschland", "image": "bodensee.jpg", "slug": "bodensee-deutschland", "region": "Europa" }
     ]
   },
   {
@@ -15,8 +16,9 @@
     "bgImage": "asien-bg.jpg",
     "description": "Ein Kontinent der Gegensätze: Asien bietet alles – von uralten Traditionen bis hin zu atemberaubenden Naturwundern.",
     "items": [
-      { "title": "Sumatra, Indonesien", "image": "sumatra.jpg" },
-      { "title": "Nationalpark Phong Nha-Ke Bang, Vietnam", "image": "vietnam.jpg" }
+      { "title": "Sumatra, Indonesien", "image": "sumatra.jpg", "slug": "sumatra-indonesien", "region": "Asien" },
+      { "title": "Nationalpark Phong Nha-Ke Bang, Vietnam", "image": "vietnam.jpg", "slug": "phong-nha-ke-bang-vietnam", "region": "Asien" },
+      { "title": "Kyoto, Japan", "image": "kyoto.jpg", "slug": "kyoto-japan", "region": "Asien" }
     ]
   },
   {
@@ -25,8 +27,9 @@
     "bgImage": "ozeanien-bg.jpg",
     "description": "Ozeaniens entspannte Atmosphäre und unberührte Natur laden dazu ein, die Seele baumeln zu lassen und Neues zu entdecken.",
     "items": [
-      { "title": "Fiordland National Park, Neuseeland", "image": "fiordland.jpg" },
-      { "title": "Rundreise Süd- & Nordinsel", "image": "leuchtturm.jpg" }
+      { "title": "Fiordland National Park, Neuseeland", "image": "fiordland.jpg", "slug": "fiordland-neuseeland", "region": "Ozeanien" },
+      { "title": "Rundreise Süd- & Nordinsel", "image": "leuchtturm.jpg", "slug": "rundreise-neuseeland", "region": "Ozeanien" },
+      { "title": "Great Barrier Reef, Australien", "image": "barrier-reef.jpg", "slug": "great-barrier-reef-australien", "region": "Ozeanien" }
     ]
   }
 ]

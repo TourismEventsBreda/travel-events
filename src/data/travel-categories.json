@@ -1,0 +1,26 @@
+{
+  "eyebrow": "Reisekategorie",
+  "title": "Wie mögen Sie Ihre Reise am liebsten?",
+  "categories": [
+    {
+      "title": "Städtetrip",
+      "image": "staedtetrip.jpg",
+      "description": "Erkunden Sie unbekannte Schätze, die zum Erkunden einladen."
+    },
+    {
+      "title": "Gruppenreisen",
+      "image": "gruppenreisen.jpg",
+      "description": "Genießen Sie Ihre Reise gemeinsam mit Freunden."
+    },
+    {
+      "title": "Adrenalin",
+      "image": "adrenalin.jpg",
+      "description": "Erleben Sie Abenteuer, die Sie an Ihre Limits bringen."
+    },
+    {
+      "title": "Incentive Reisen",
+      "image": "incentive.jpg",
+      "description": "Steigern Sie den Teamzusammenhalt auf eine unvergessliche Weise."
+    }
+  ]
+}

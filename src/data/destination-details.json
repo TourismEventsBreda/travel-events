@@ -1,0 +1,137 @@
+{
+  "breda-niederlande": {
+    "title": "Breda, Niederlande",
+    "region": "Europa",
+    "image": "breda.jpg",
+    "intro": "Breda – die Perle Nordbrabants – vereint königliche Geschichte mit jungem, kreativem Flair. Schlendern Sie durch die mittelalterlichen Gassen, entdecken Sie versteckte Innenhöfe und genießen Sie das burgundische Lebensgefühl.",
+    "highlights": [
+      "Grote Kerk – die imposante Liebfrauenkirche mit ihrem 97 Meter hohen Turm",
+      "Begijnhof – einer der besterhaltenen Beginenhöfe Flanderns",
+      "Kasteel van Breda – Stammsitz der Oranier, heute Königliche Militärakademie",
+      "Blind Walls Gallery – über 100 Wandgemälde erzählen die Geschichten der Stadt",
+      "Mastbos – einer der ältesten Wälder der Niederlande, ideal zum Wandern"
+    ],
+    "bestTime": "April bis Oktober für milde Temperaturen und lebendige Terrassenkultur.",
+    "tip": "Probieren Sie unbedingt die lokale Spezialität: ein ‚Bredaas Bier‘ in einer der vielen Brauereien der Stadt."
+  },
+  "ludwigsburg-deutschland": {
+    "title": "Ludwigsburg, Deutschland",
+    "region": "Europa",
+    "image": "ludwigsburg.jpg",
+    "intro": "Ludwigsburg – das barocke Gesamtkunstwerk. Das Residenzschloss, die prachtvollen Gärten und das einzigartige Blühende Barock machen diese Stadt zu einem unvergesslichen Erlebnis.",
+    "highlights": [
+      "Residenzschloss Ludwigsburg – eines der größten Barockschlösser Deutschlands",
+      "Blühendes Barock – traumhafte Gartenanlage mit Märchengarten",
+      "Jagdschloss Favorite – ein Kleinod barocker Baukunst mit Seeblick",
+      "Marktplatz – Arkaden, Cafés und das pulsierende Herz der Stadt",
+      "Kürbisausstellung – die weltweit größte Kürbisausstellung im Herbst"
+    ],
+    "bestTime": "März bis Oktober, besonders zur Kürbisausstellung (Sep–Nov) und zur Gartenschau im Frühjahr.",
+    "tip": "Der Besuch des Märchengartens im Blühenden Barock ist ein Muss für Familien und Märchenliebhaber."
+  },
+  "sumatra-indonesien": {
+    "title": "Sumatra, Indonesien",
+    "region": "Asien",
+    "image": "sumatra.jpg",
+    "intro": "Sumatra – eine Insel der Superlative: dichter Dschungel, brodelnde Vulkane und eine Tierwelt, die nirgendwo sonst zu finden ist. Begegnen Sie den letzten Orang-Utans in freier Wildbahn.",
+    "highlights": [
+      "Gunung Leuser Nationalpark – Heimat der Sumatra-Orang-Utans",
+      "Lake Toba – der größte Kratersee der Welt mit der Insel Samosir",
+      "Bukit Lawang – Ökotourismus und Orang-Utan-Beobachtung",
+      "Harau Valley – spektakuläre Felsformationen und Wasserfälle",
+      "Traditionelle Batak-Kultur mit einzigartiger Architektur und Musik"
+    ],
+    "bestTime": "Mai bis September (Trockenzeit) für optimale Trekking-Bedingungen.",
+    "tip": "Buchen Sie eine mehrtägige Dschungeltour mit lokalen Guides – das Erlebnis, wilde Orang-Utans zu sehen, ist unbeschreiblich."
+  },
+  "phong-nha-ke-bang-vietnam": {
+    "title": "Nationalpark Phong Nha-Ke Bang, Vietnam",
+    "region": "Asien",
+    "image": "vietnam.jpg",
+    "intro": "Phong Nha-Ke Bang – ein UNESCO-Weltnaturerbe mit den spektakulärsten Höhlensystemen der Welt. Hier liegt die größte Höhle der Erde: Hang Son Doong.",
+    "highlights": [
+      "Hang Son Doong – die größte Höhle der Welt mit eigenem Dschungel und Fluss",
+      "Paradise Cave (Thiên Đường) – atemberaubende Tropfsteinformationen",
+      "Phong Nha Cave – eine Wasserhöhle, die per Boot erkundet wird",
+      "Dark Cave – Abenteuer mit Zipline, Schwimmen und Schlammbad",
+      "Botanischer Garten – über 500 Pflanzenarten auf markierten Wanderwegen"
+    ],
+    "bestTime": "Februar bis August, wenn die Temperaturen angenehm und die Höhlen gut zugänglich sind.",
+    "tip": "Eine Übernachtung im Dschungelcamp macht die Höhlenerkundung zu einem echten Abenteuer – früh buchen!"
+  },
+  "fiordland-neuseeland": {
+    "title": "Fiordland National Park, Neuseeland",
+    "region": "Ozeanien",
+    "image": "fiordland.jpg",
+    "intro": "Fiordland – dramatische Fjorde, tosende Wasserfälle und uralte Regenwälder. Dieser Nationalpark an der Südwestspitze Neuseelands gehört zum Weltnaturerbe und zählt zu den schönsten Landschaften der Erde.",
+    "highlights": [
+      "Milford Sound – Rudyard Kipling nannte ihn das ‚achte Weltwunder‘",
+      "Doubtful Sound – der tiefste und ruhigste Fjord, perfekt für Kajaktouren",
+      "Kepler Track – einer der Great Walks mit spektakulären Ausblicken",
+      "Lake Te Anau – Tor zum Fiordland und zweitgrößter See Neuseelands",
+      "Glowworm Caves – magische Höhlen voller leuchtender Glühwürmchen"
+    ],
+    "bestTime": "Oktober bis April (neuseeländischer Sommer) für die besten Wander- und Kajakbedingungen.",
+    "tip": "Ein Rundflug über den Milford Sound bietet eine unvergleichliche Perspektive auf die Fjorde und Gipfel."
+  },
+  "rundreise-neuseeland": {
+    "title": "Rundreise Süd- & Nordinsel, Neuseeland",
+    "region": "Ozeanien",
+    "image": "leuchtturm.jpg",
+    "intro": "Von den geothermalen Wundern der Nordinsel bis zu den Gletschern der Südinsel – Neuseeland ist ein Land der Extreme und eine Rundreise das ultimative Abenteuer.",
+    "highlights": [
+      "Rotorua – Geysire, heiße Quellen und die faszinierende Māori-Kultur",
+      "Tongariro Alpine Crossing – eine der schönsten Tageswanderungen der Welt",
+      "Abel Tasman Nationalpark – goldene Strände und türkisfarbenes Wasser",
+      "Franz-Josef- und Fox-Gletscher – Gletscherwanderungen im Regenwald",
+      "Queenstown – die Abenteuerhauptstadt mit Bungy, Jetboat und Weinbergen"
+    ],
+    "bestTime": "November bis März für warmes Wetter auf beiden Inseln. Skifahren von Juni bis September.",
+    "tip": "Mieten Sie ein Campervan – so erleben Sie die Freiheit Neuseelands am intensivsten und entdecken versteckte Orte abseits der Route."
+  },
+  "bodensee-deutschland": {
+    "title": "Bodensee, Deutschland",
+    "region": "Europa",
+    "image": "bodensee.jpg",
+    "intro": "Der Bodensee – wo Deutschland, Österreich und die Schweiz aufeinandertreffen. Eine Region voller kultureller Vielfalt, mediterranem Flair und atemberaubender Naturkulisse vor der Alpenpanorama.",
+    "highlights": [
+      "Insel Mainau – die Blumeninsel mit botanischen Gärten und Schmetterlingshaus",
+      "UNESCO-Welterbe Klosterinsel Reichenau – Wiege der abendländischen Kultur",
+      "Pfahlbauten Unteruhldingen – eines der größten Freilichtmuseen Europas",
+      "Zeppelin Museum Friedrichshafen – Luftfahrtgeschichte hautnah erleben",
+      "Seeuferpromenade Konstanz – mediterranes Flair mit Alpenblick"
+    ],
+    "bestTime": "Mai bis September für warme Temperaturen, ideal für Schifffahrten und Radtouren rund um den See.",
+    "tip": "Eine Schifffahrt bei Sonnenuntergang mit Blick auf die Alpen ist ein unvergessliches Erlebnis."
+  },
+  "kyoto-japan": {
+    "title": "Kyoto, Japan",
+    "region": "Asien",
+    "image": "kyoto.jpg",
+    "intro": "Kyoto – das kulturelle Herz Japans mit über 2000 Tempeln, traditionellen Teehäusern und der zeitlosen Schönheit der Geisha-Distrikte. Eine Stadt, die Vergangenheit und Gegenwart meisterhaft verbindet.",
+    "highlights": [
+      "Fushimi Inari-Taisha – tausende zinnoberrote Torii-Tore auf einem heiligen Bergpfad",
+      "Kinkaku-ji – der Goldene Pavillon, gespiegelt im Teich der Harmonie",
+      "Bambuswald von Arashiyama – ein grüner Säulengang der Natur",
+      "Geisha-Distrikt Gion – traditionelle Holzhäuser, Teehäuser und echte Geiko",
+      "Kiyomizu-dera – Tempel mit atemberaubendem Blick über ganz Kyoto"
+    ],
+    "bestTime": "März bis Mai (Kirschblüte) und Oktober bis November (Laubfärbung) für die magischsten Momente.",
+    "tip": "Buchen Sie eine traditionelle Teezeremonie in einem authentischen Teehaus – eine Erfahrung für alle Sinne."
+  },
+  "great-barrier-reef-australien": {
+    "title": "Great Barrier Reef, Australien",
+    "region": "Ozeanien",
+    "image": "barrier-reef.jpg",
+    "intro": "Das Great Barrier Reef – das größte Korallenriff der Welt und ein UNESCO-Weltnaturerbe. Eine farbenprächtige Unterwasserwelt mit über 1500 Fischarten, Schildkröten und Mantarochen erwartet Sie.",
+    "highlights": [
+      "Whitsunday Islands – 74 tropische Inseln mit weißem Sandstrand und türkisfarbenem Wasser",
+      "Heart Reef – die berühmte herzförmige Korallenformation aus der Vogelperspektive",
+      "Green Island – ein Korallenparadies mit Regenwald direkt vor Cairns",
+      "Whitehaven Beach – einer der schönsten Strände der Welt mit reinem Silicasand",
+      "Agincourt Reef – spektakuläre Tauch- und Schnorchelspots am äußeren Riff"
+    ],
+    "bestTime": "Juni bis Oktober für optimale Sichtweiten und angenehme Wassertemperaturen.",
+    "tip": "Ein Helikopter-Rundflug über das Heart Reef und die Whitsundays bietet die spektakulärste Perspektive auf dieses Naturwunder."
+  }
+}

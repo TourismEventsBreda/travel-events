@@ -1,8 +1,10 @@
 <template>
   <header class="nav">
-    <div class="logo">
-      <span v-for="line in logo" :key="line">{{ line }}<br /></span>
-    </div>
+    <router-link to="/" class="logo-link" aria-label="Zur Startseite">
+      <div class="logo">
+        <span v-for="line in logo" :key="line">{{ line }}<br /></span>
+      </div>
+    </router-link>
     <div class="lang">{{ langLabel }}</div>
   </header>
 </template>

@@ -1,0 +1,21 @@
+{
+  "eyebrow": "Unser Vorgehen",
+  "title": "So planen wir Ihre Reise",
+  "cards": [
+    {
+      "id": 1,
+      "title": "1. Beratung",
+      "description": "In einem persönlichen Gespräch lernen wir Ihre Wünsche und Vorstellungen kennen. Gemeinsam legen wir die Eckpfeiler Ihrer Traumreise fest."
+    },
+    {
+      "id": 2,
+      "title": "2. Planung",
+      "description": "Wir erstellen einen maßgeschneiderten Reiseplan – mit sorgfältig ausgewählten Unterkünften, Aktivitäten und Routen, die perfekt zu Ihnen passen."
+    },
+    {
+      "id": 3,
+      "title": "3. Durchführung",
+      "description": "Während Ihrer Reise sind wir für Sie da. Sie genießen unbeschwerte Tage, wir kümmern uns um den reibungslosen Ablauf vor Ort."
+    }
+  ]
+}
