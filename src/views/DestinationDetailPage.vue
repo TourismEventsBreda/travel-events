@@ -35,7 +35,7 @@
       </div>
     </section>
 
-    <AppFooter text="© 2026 Tourismus Events Breda" />
+    <AppFooter />
   </div>
 </template>
 

@@ -98,7 +98,7 @@
       <router-link to="/" class="impressum-back-bottom">&larr; Zurück zur Startseite</router-link>
     </section>
 
-    <AppFooter text="© 2026 Tourismus Events Breda" />
+    <AppFooter />
   </div>
 </template>
 

@@ -11,6 +11,8 @@
       :destinations="destinations"
     />
 
+    <CTASection bgImage="cta-beach.jpg" />
+
     <ExperienceCards
       :eyebrow="site.experiences.eyebrow"
       :title="site.experiences.title"
@@ -21,13 +23,11 @@
       :data="process"
     />
 
-    <CTASection bgImage="cta-beach.jpg" />
+    <TravelCategories :data="travelCategories" />
 
     <NewsletterSection :data="newsletter" />
 
-    <TravelCategories :data="travelCategories" />
-
-    <AppFooter :text="site.footer.text" />
+    <AppFooter />
   </div>
 </template>
 

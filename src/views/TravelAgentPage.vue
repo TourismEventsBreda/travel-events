@@ -150,7 +150,7 @@
       <router-link to="/" class="agentur-back">&larr; Zurück zur Startseite</router-link>
     </section>
 
-    <AppFooter text="© 2026 Tourism Events Breda" />
+    <AppFooter />
   </div>
 </template>
 

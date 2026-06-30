@@ -23,7 +23,7 @@
       :experiences="experiences"
     />
 
-    <AppFooter :text="site.footer.text" />
+    <AppFooter />
   </div>
 </template>
 

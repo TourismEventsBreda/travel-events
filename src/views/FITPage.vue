@@ -66,7 +66,7 @@
       <a href="#" class="btn">{{ data.cta.button }}</a>
     </section>
 
-    <AppFooter :text="site.footer.text" />
+    <AppFooter />
   </div>
 </template>
 
