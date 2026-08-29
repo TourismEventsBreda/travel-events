@@ -12,7 +12,13 @@
       "Mastbos – einer der ältesten Wälder der Niederlande, ideal zum Wandern"
     ],
     "bestTime": "April bis Oktober für milde Temperaturen und lebendige Terrassenkultur.",
-    "tip": "Probieren Sie unbedingt die lokale Spezialität: ein ‚Bredaas Bier‘ in einer der vielen Brauereien der Stadt."
+    "tip": "Probieren Sie unbedingt die lokale Spezialität: ein ‚Bredaas Bier' in einer der vielen Brauereien der Stadt.",
+    "categories": [
+      { "title": "Königstag", "image": "staedtetrip.jpg", "description": "Erlebe den Königstag in Breda – mit Straßenfesten, Livemusik und orangefarbener Stimmung in der ganzen Stadt.", "slug": "/breda/koenigstag" },
+      { "title": "Jazz Festival", "image": "gruppenreisen.jpg", "description": "Genießen Sie Weltklasse-Jazz beim jährlichen Breda Jazz Festival in historischer Altstadt-Kulisse.", "slug": "/breda/jazz-festival" },
+      { "title": "NAC", "image": "adrenalin.jpg", "description": "Erleben Sie die Leidenschaft des Fußballs – ein Heimspiel von NAC Breda im Rat Verlegh Stadion.", "slug": "/breda/nac" },
+      { "title": "Wochenendtrip", "image": "incentive.jpg", "description": "Das perfekte Wochenende: Mittelalter-Flair, Burgundische Küche und lebendige Terrassenkultur.", "slug": "/breda/wochenendtrip" }
+    ]
   },
   "ludwigsburg-deutschland": {
     "title": "Ludwigsburg, Deutschland",
@@ -42,7 +48,13 @@
       "Traditionelle Batak-Kultur mit einzigartiger Architektur und Musik"
     ],
     "bestTime": "Mai bis September (Trockenzeit) für optimale Trekking-Bedingungen.",
-    "tip": "Buchen Sie eine mehrtägige Dschungeltour mit lokalen Guides – das Erlebnis, wilde Orang-Utans zu sehen, ist unbeschreiblich."
+    "tip": "Buchen Sie eine mehrtägige Dschungeltour mit lokalen Guides – das Erlebnis, wilde Orang-Utans zu sehen, ist unbeschreiblich.",
+    "categories": [
+      { "title": "Orang-Utan Trekking", "image": "staedtetrip.jpg", "description": "Mehrtägige Dschungeltour zu den letzten wilden Orang-Utans Sumatras.", "slug": "/sumatra/orang-utan-trekking" },
+      { "title": "Lake Toba", "image": "gruppenreisen.jpg", "description": "Der größte Kratersee der Welt – erleben Sie die Insel Samosir und Batak-Kultur.", "slug": "/sumatra/lake-toba" },
+      { "title": "Vulkan Bromo", "image": "adrenalin.jpg", "description": "Sonnenaufgang über dem Bromo-Vulkan – ein unvergessliches Naturschauspiel.", "slug": "/sumatra/vulkan-bromo" },
+      { "title": "Sumatra Rundreise", "image": "incentive.jpg", "description": "Die Highlights Sumatras in einer Woche – Dschungel, Seen und Kultur pur.", "slug": "/sumatra/rundreise" }
+    ]
   },
   "phong-nha-ke-bang-vietnam": {
     "title": "Nationalpark Phong Nha-Ke Bang, Vietnam",
@@ -57,7 +69,13 @@
       "Botanischer Garten – über 500 Pflanzenarten auf markierten Wanderwegen"
     ],
     "bestTime": "Februar bis August, wenn die Temperaturen angenehm und die Höhlen gut zugänglich sind.",
-    "tip": "Eine Übernachtung im Dschungelcamp macht die Höhlenerkundung zu einem echten Abenteuer – früh buchen!"
+    "tip": "Eine Übernachtung im Dschungelcamp macht die Höhlenerkundung zu einem echten Abenteuer – früh buchen!",
+    "categories": [
+      { "title": "Hang Son Doong Expedition", "image": "staedtetrip.jpg", "description": "Erkunden Sie die größte Höhle der Welt – ein mehrtägiges Dschungel- und Höhlenabenteuer mit eigenem Ökosystem.", "slug": "/phong-nha/hang-son-doong" },
+      { "title": "Paradise Cave", "image": "gruppenreisen.jpg", "description": "Atemberaubende Tropfsteinformationen in der Thiên-Đường-Höhle – die schönste Trockenhöhle Asiens.", "slug": "/phong-nha/paradise-cave" },
+      { "title": "Dark Cave Abenteuer", "image": "adrenalin.jpg", "description": "Zipline, Schwimmen und Schlammbad in der mystischen Dark Cave – Abenteuer pur.", "slug": "/phong-nha/dark-cave" },
+      { "title": "Vietnam Rundreise", "image": "incentive.jpg", "description": "Die Highlights Vietnams in einer Rundreise – von Hanoi über Phong Nha bis Hoi An.", "slug": "/phong-nha/rundreise" }
+    ]
   },
   "fiordland-neuseeland": {
     "title": "Fiordland National Park, Neuseeland",
@@ -72,7 +90,13 @@
       "Glowworm Caves – magische Höhlen voller leuchtender Glühwürmchen"
     ],
     "bestTime": "Oktober bis April (neuseeländischer Sommer) für die besten Wander- und Kajakbedingungen.",
-    "tip": "Ein Rundflug über den Milford Sound bietet eine unvergleichliche Perspektive auf die Fjorde und Gipfel."
+    "tip": "Ein Rundflug über den Milford Sound bietet eine unvergleichliche Perspektive auf die Fjorde und Gipfel.",
+    "categories": [
+      { "title": "Milford Sound Cruise", "image": "staedtetrip.jpg", "description": "Eine unvergessliche Kreuzfahrt durch den Milford Sound – Wasserfälle, Fjorde und Delfine hautnah.", "slug": "/fiordland/milford-sound" },
+      { "title": "Kepler Track", "image": "gruppenreisen.jpg", "description": "Einer der Great Walks Neuseelands – alpine Gipfel, tiefe Fjorde und uralte Regenwälder.", "slug": "/fiordland/kepler-track" },
+      { "title": "Glowworm Caves", "image": "adrenalin.jpg", "description": "Magische Bootsfahrt durch die Glühwürmchen-Höhlen von Te Anau.", "slug": "/fiordland/glowworm-caves" },
+      { "title": "Fiordland Rundreise", "image": "incentive.jpg", "description": "Die Highlights des Fiordland in einer Woche – von Milford Sound bis zur Kepler Track.", "slug": "/fiordland/rundreise" }
+    ]
   },
   "rundreise-neuseeland": {
     "title": "Rundreise Süd- & Nordinsel, Neuseeland",
@@ -87,7 +111,13 @@
       "Queenstown – die Abenteuerhauptstadt mit Bungy, Jetboat und Weinbergen"
     ],
     "bestTime": "November bis März für warmes Wetter auf beiden Inseln. Skifahren von Juni bis September.",
-    "tip": "Mieten Sie ein Campervan – so erleben Sie die Freiheit Neuseelands am intensivsten und entdecken versteckte Orte abseits der Route."
+    "tip": "Mieten Sie ein Campervan – so erleben Sie die Freiheit Neuseelands am intensivsten und entdecken versteckte Orte abseits der Route.",
+    "categories": [
+      { "title": "Nordinsel", "image": "staedtetrip.jpg", "description": "Geothermale Wunder, Māori-Kultur und Hobbiton – die Nordinsel in voller Pracht.", "slug": "/neuseeland/nordinsel" },
+      { "title": "Südinsel", "image": "gruppenreisen.jpg", "description": "Gletscher, Fjorde und Alpenlandschaften – die Südinsel ist ein Paradies für Naturliebhaber.", "slug": "/neuseeland/suedinsel" },
+      { "title": "Gletscher-Trekking", "image": "adrenalin.jpg", "description": "Wandern Sie auf Franz-Josef- und Fox-Gletscher – uraltes Eis der Südalpen.", "slug": "/neuseeland/gletscher" },
+      { "title": "Neuseeland Komplett", "image": "incentive.jpg", "description": "Die ultimative Rundreise – Nord- und Südinsel in einem unvergesslichen Abenteuer.", "slug": "/neuseeland/komplett" }
+    ]
   },
   "bodensee-deutschland": {
     "title": "Bodensee, Deutschland",
@@ -117,7 +147,13 @@
       "Kiyomizu-dera – Tempel mit atemberaubendem Blick über ganz Kyoto"
     ],
     "bestTime": "März bis Mai (Kirschblüte) und Oktober bis November (Laubfärbung) für die magischsten Momente.",
-    "tip": "Buchen Sie eine traditionelle Teezeremonie in einem authentischen Teehaus – eine Erfahrung für alle Sinne."
+    "tip": "Buchen Sie eine traditionelle Teezeremonie in einem authentischen Teehaus – eine Erfahrung für alle Sinne.",
+    "categories": [
+      { "title": "Tempel-Tour", "image": "staedtetrip.jpg", "description": "Besuchen Sie die schönsten Tempel Kyotos – vom Goldenen Pavillon bis zum Fushimi Inari.", "slug": "/kyoto/tempel-tour" },
+      { "title": "Teezeremonie", "image": "gruppenreisen.jpg", "description": "Erleben Sie eine authentische japanische Teezeremonie in einem traditionellen Teehaus.", "slug": "/kyoto/teezeremonie" },
+      { "title": "Geisha-Abend", "image": "adrenalin.jpg", "description": "Genießen Sie einen exklusiven Abend mit einer echten Geiko im historischen Distrikt Gion.", "slug": "/kyoto/geisha-abend" },
+      { "title": "Kyoto Rundreise", "image": "incentive.jpg", "description": "Die Essenz Kyotos in einer kompakten Rundreise – alle Highlights in vier Tagen.", "slug": "/kyoto/rundreise" }
+    ]
   },
   "great-barrier-reef-australien": {
     "title": "Great Barrier Reef, Australien",
@@ -132,6 +168,12 @@
       "Agincourt Reef – spektakuläre Tauch- und Schnorchelspots am äußeren Riff"
     ],
     "bestTime": "Juni bis Oktober für optimale Sichtweiten und angenehme Wassertemperaturen.",
-    "tip": "Ein Helikopter-Rundflug über das Heart Reef und die Whitsundays bietet die spektakulärste Perspektive auf dieses Naturwunder."
+    "tip": "Ein Helikopter-Rundflug über das Heart Reef und die Whitsundays bietet die spektakulärste Perspektive auf dieses Naturwunder.",
+    "categories": [
+      { "title": "Whitsundays Segeln", "image": "staedtetrip.jpg", "description": "Segeln Sie durch 74 tropische Inseln mit weißem Sandstrand und türkisfarbenem Wasser.", "slug": "/barrier-reef/whitsundays" },
+      { "title": "Heart Reef Flug", "image": "gruppenreisen.jpg", "description": "Ein Rundflug über das herzförmige Heart Reef – der romantischste Anblick des Riffs.", "slug": "/barrier-reef/heart-reef" },
+      { "title": "Tauch-Safari", "image": "adrenalin.jpg", "description": "Tauchen und Schnorcheln am Agincourt Reef – farbenprächtige Korallen und Meeresschildkröten.", "slug": "/barrier-reef/tauch-safari" },
+      { "title": "Riff Rundreise", "image": "incentive.jpg", "description": "Das Beste des Great Barrier Reef in einer kompakten Rundreise – von Cairns bis zu den Whitsundays.", "slug": "/barrier-reef/rundreise" }
+    ]
   }
 }

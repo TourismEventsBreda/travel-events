@@ -25,8 +25,6 @@
 
     <TravelCategories :data="travelCategories" />
 
-    <NewsletterSection :data="newsletter" />
-
     <AppFooter />
   </div>
 </template>

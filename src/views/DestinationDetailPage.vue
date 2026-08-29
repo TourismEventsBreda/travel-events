@@ -1,14 +1,13 @@
 <template>
   <div class="detail-page">
-    <SiteNav :logo="site.logo" :langLabel="site.langLabel" />
-
-    <!-- Hero -->
-    <section class="detail-hero" :style="{ backgroundImage: `url(${detail.image})` }">
+    <!-- Hero mit integriertem Header -->
+    <section class="detail-hero" :style="{ backgroundImage: `url(/${detail.image})` }">
       <div class="detail-hero-overlay"></div>
-      <router-link to="/" class="detail-hero-content" :aria-label="detail.title">
-        <span class="detail-region">{{ detail.region }}</span>
+      <SiteNav :logo="site.logo" :langLabel="site.langLabel" />
+      <div class="detail-hero-content">
+        <router-link to="/reiseziele" class="detail-region">{{ detail.region }}</router-link>
         <h1>{{ detail.title }}</h1>
-      </router-link>
+      </div>
     </section>
 
     <!-- Inhalt -->
@@ -35,6 +34,8 @@
       </div>
     </section>
 
+    <TravelCategories :data="detailCategories" />
+
     <AppFooter />
   </div>
 </template>
@@ -44,11 +45,20 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import site from '../data/site.json'
 import details from '../data/destination-details.json'
+import travelCategories from '../data/travel-categories.json'
 import SiteNav from '../components/SiteNav.vue'
+import TravelCategories from '../components/TravelCategories.vue'
 import AppFooter from '../components/AppFooter.vue'
 
 const route = useRoute()
 const detail = computed(() => details[route.params.slug] || { title: 'Nicht gefunden' })
+const detailCategories = computed(() => {
+  const d = detail.value
+  if (d.categories && d.categories.length) {
+    return { eyebrow: 'Reisekategorie', title: 'Wie mögen Sie Ihre Reise am liebsten?', categories: d.categories }
+  }
+  return travelCategories
+})
 </script>
 
 <style scoped>
@@ -66,7 +76,8 @@ const detail = computed(() => details[route.params.slug] || { title: 'Nicht gefu
   background-size: cover;
   background-position: center;
   display: flex;
-  align-items: flex-end;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .detail-hero-overlay {
@@ -85,25 +96,21 @@ const detail = computed(() => details[route.params.slug] || { title: 'Nicht gefu
   z-index: 2;
   display: block;
   padding: 60px 90px;
-  text-decoration: none;
   color: inherit;
-  cursor: pointer;
-}
-
-.detail-hero-content:hover h1 {
-  text-decoration: underline;
-  text-underline-offset: 12px;
-  text-decoration-thickness: 2px;
-  text-decoration-color: rgba(255,255,255,0.5);
 }
 
 .detail-region {
   display: inline-block;
-  font-size: 14px;
+  font-size: 19px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--color-accent);
   margin-bottom: 10px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.detail-region:hover {
+  color: #fff;
 }
 
 .detail-hero-content h1 {

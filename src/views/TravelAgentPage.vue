@@ -1,15 +1,11 @@
 <template>
   <div class="agentur-page">
-    <SiteNav :logo="site.logo" :langLabel="site.langLabel" />
-
-    <div class="agentur-top-bar">
-      <router-link to="/" class="agentur-back">&larr; Zurück zur Startseite</router-link>
-    </div>
-
-    <!-- ===== HERO ===== -->
+    <!-- ===== HERO mit integriertem Header ===== -->
     <section class="agentur-hero">
       <div class="agentur-hero-bg" :style="{ backgroundImage: `url(${bgImage})` }"></div>
       <div class="agentur-hero-overlay"></div>
+      <SiteNav :logo="site.logo" :langLabel="site.langLabel" />
+      <router-link to="/" class="agentur-back">&larr; Zurück zur Startseite</router-link>
       <div class="agentur-hero-content">
         <h1>Werden Sie TEB Partner – mit Erfahrung zum Erfolg</h1>
         <p>
@@ -170,16 +166,16 @@ const bgImage = 'europa-bg.jpg'
 }
 
 /* Back links */
-.agentur-top-bar {
-  padding: 16px 90px 0;
-}
 .agentur-back {
   display: inline-block;
+  position: relative;
+  z-index: 3;
   color: var(--color-accent);
   font-size: 16px;
   text-decoration: none;
   transition: color 0.3s;
-  margin: 10px 0;
+  margin: 10px 0 0 90px;
+  align-self: flex-start;
 }
 .agentur-back:hover {
   color: var(--color-text);
@@ -190,6 +186,7 @@ const bgImage = 'europa-bg.jpg'
   position: relative;
   min-height: 70vh;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   overflow: hidden;

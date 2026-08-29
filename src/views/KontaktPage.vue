@@ -47,6 +47,8 @@
       </div>
       <router-link to="/" class="legal-back" style="margin-top:20px;">&larr; Zurück zur Startseite</router-link>
     </section>
+    <NewsletterSection :data="newsletter" />
+
     <AppFooter />
   </div>
 </template>
@@ -54,7 +56,9 @@
 <script setup>
 import { ref } from 'vue'
 import site from '../data/site.json'
+import newsletter from '../data/newsletter.json'
 import SiteNav from '../components/SiteNav.vue'
+import NewsletterSection from '../components/NewsletterSection.vue'
 import AppFooter from '../components/AppFooter.vue'
 
 const name = ref('')

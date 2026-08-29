@@ -5,13 +5,24 @@
 
     <div class="tc-grid">
       <article v-for="cat in data.categories" :key="cat.title" class="tc-card">
-        <div class="tc-img-wrap">
-          <img :src="cat.image" :alt="cat.title" />
-        </div>
-        <div class="tc-body">
-          <h3>{{ cat.title }}</h3>
-          <p>{{ cat.description }}</p>
-        </div>
+        <router-link v-if="cat.slug" :to="cat.slug" class="tc-link">
+          <div class="tc-img-wrap">
+            <img :src="cat.image" :alt="cat.title" />
+          </div>
+          <div class="tc-body">
+            <h3>{{ cat.title }}</h3>
+            <p>{{ cat.description }}</p>
+          </div>
+        </router-link>
+        <template v-else>
+          <div class="tc-img-wrap">
+            <img :src="cat.image" :alt="cat.title" />
+          </div>
+          <div class="tc-body">
+            <h3>{{ cat.title }}</h3>
+            <p>{{ cat.description }}</p>
+          </div>
+        </template>
       </article>
     </div>
   </section>
@@ -57,6 +68,12 @@ defineProps({
 .tc-card {
   text-align: left;
   transition: transform 0.35s ease;
+}
+
+.tc-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
 }
 
 .tc-card:hover {

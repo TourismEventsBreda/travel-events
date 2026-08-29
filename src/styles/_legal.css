@@ -84,6 +84,7 @@
 
 .legal-block strong {
   color: var(--color-text);
+  font-size: 21px;
 }
 
 @media (max-width: 768px) {

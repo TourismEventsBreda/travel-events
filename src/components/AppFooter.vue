@@ -1,6 +1,6 @@
 <template>
   <footer class="app-footer">
-    <p class="footer-copy">© 2026 Tourismus Events Breda</p>
+    <p class="footer-copy">© 2026 Tourism Events Breda</p>
     <nav class="footer-links">
       <router-link to="/cookie-hinweis">Cookie-Hinweis</router-link>
       <router-link to="/cookie-einstellungen">Cookie-Einstellungen</router-link>

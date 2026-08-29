@@ -5,17 +5,27 @@
         <span v-for="line in logo" :key="line">{{ line }}<br /></span>
       </div>
     </router-link>
-    <div class="nav-menu" ref="menuRef">
-      <button class="nav-toggle" @click="open = !open" :aria-expanded="open">
-        <span>Menü</span>
-        <span class="nav-arrow" :class="{ open }">&#9662;</span>
-      </button>
-      <nav v-show="open" class="nav-dropdown" @click="open = false">
-        <router-link to="/ueber-uns">Über uns</router-link>
-        <router-link to="/reiseziele">Reiseziele</router-link>
-        <router-link to="/faq">FAQ</router-link>
-        <router-link to="/kontakt">Kontakt</router-link>
-      </nav>
+    <div class="nav-right">
+      <div class="nav-langs">
+        <span class="nav-lang" :class="{ active: activeLang === 'EN' }" @click="activeLang = 'EN'">EN</span>
+        <span class="nav-lang-sep">/</span>
+        <span class="nav-lang" :class="{ active: activeLang === 'DE' }" @click="activeLang = 'DE'">DE</span>
+        <span class="nav-lang-sep">/</span>
+        <span class="nav-lang" :class="{ active: activeLang === 'NL' }" @click="activeLang = 'NL'">NL</span>
+      </div>
+      <div class="nav-menu" ref="menuRef">
+        <button class="nav-toggle" @click="open = !open" :aria-expanded="open">
+          <span>Menü</span>
+          <span class="nav-arrow" :class="{ open }">&#9662;</span>
+        </button>
+        <nav v-show="open" class="nav-dropdown" @click="open = false">
+          <router-link to="/ueber-uns">Über uns</router-link>
+          <router-link to="/kontakt">Kontakt</router-link>
+          <router-link to="/reiseziele">Reiseziele</router-link>
+          <router-link to="/reisekategorien">Reisekategorien</router-link>
+          <router-link to="/faq">Ihre Fragen</router-link>
+        </nav>
+      </div>
     </div>
   </header>
 </template>
@@ -29,6 +39,7 @@ defineProps({
 })
 
 const open = ref(false)
+const activeLang = ref('DE')
 const menuRef = ref(null)
 
 function closeOnClickOutside(e) {

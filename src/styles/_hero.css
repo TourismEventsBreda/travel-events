@@ -19,13 +19,7 @@
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    to bottom,
-    rgba(0, 0, 0, 0.22) 0%,
-    rgba(0, 0, 0, 0.22) 65%,
-    rgba(0, 59, 47, 0.96) 95%,
-    #003b2f 100%
-  );
+  background: none;
   z-index: 1;
 }
 
@@ -43,6 +37,8 @@
   justify-content: space-between;
   padding: 48px 70px;
   flex-shrink: 0;
+  position: relative;
+  z-index: 3;
 }
 
 .logo-link {
@@ -56,6 +52,41 @@
 }
 
 /* ---- Dropdown-Navigation ---- */
+.nav-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.nav-langs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--color-text);
+  opacity: 0.8;
+}
+
+.nav-lang {
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 3px;
+  transition: color 0.2s, opacity 0.2s;
+  opacity: 0.6;
+}
+
+.nav-lang:hover,
+.nav-lang.active {
+  opacity: 1;
+  color: var(--color-accent);
+}
+
+.nav-lang-sep {
+  opacity: 0.35;
+}
+
 .nav-menu {
   position: relative;
 }
@@ -63,15 +94,15 @@
 .nav-toggle {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   background: none;
   border: none;
   color: var(--color-text);
   font-family: var(--font-serif);
-  font-size: 18px;
+  font-size: 15px;
   font-weight: bold;
   cursor: pointer;
-  padding: 8px 0;
+  padding: 4px 0;
 }
 
 .nav-toggle:hover {
@@ -80,7 +111,7 @@
 
 .nav-arrow {
   display: inline-block;
-  font-size: 14px;
+  font-size: 12px;
   transition: transform 0.25s;
 }
 
@@ -92,28 +123,28 @@
   position: absolute;
   top: 100%;
   right: 0;
-  min-width: 200px;
-  background: rgba(0, 30, 25, 0.95);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 248, 232, 0.12);
+  min-width: 160px;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 6px;
-  padding: 10px 0;
-  margin-top: 8px;
+  padding: 6px 0;
+  margin-top: 6px;
   z-index: 100;
 }
 
 .nav-dropdown a {
   display: block;
-  padding: 12px 24px;
-  color: var(--color-text);
+  padding: 8px 18px;
+  color: #fff;
   text-decoration: none;
-  font-size: 16px;
-  transition: background 0.2s, color 0.2s;
+  font-size: 14px;
+  text-align: right;
+  transition: background 0.2s;
 }
 
 .nav-dropdown a:hover {
-  background: rgba(255, 248, 232, 0.08);
-  color: var(--color-accent);
+  background: rgba(255, 255, 255, 0.2);
 }
 
 .hero-text {
