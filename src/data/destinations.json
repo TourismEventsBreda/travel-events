@@ -5,7 +5,7 @@
     "bgImage": "europa-bg.jpg",
     "description": "Entdecken Sie die noch verborgenen Schätze Europas, abseits der Touristenpfade – von malerischen Altstädten bis hin zu kulturellen Highlights.",
     "items": [
-      { "title": "Breda, Niederlande", "image": "breda.jpg", "slug": "breda-niederlande", "region": "Europa" },
+      { "title": "Breda, Niederlande", "image": "Photos/A1.jfif", "slug": "breda-niederlande", "region": "Europa" },
       { "title": "Ludwigsburg, Deutschland", "image": "ludwigsburg.jpg", "slug": "ludwigsburg-deutschland", "region": "Europa" },
       { "title": "Bodensee, Deutschland", "image": "bodensee.jpg", "slug": "bodensee-deutschland", "region": "Europa" }
     ]

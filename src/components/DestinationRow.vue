@@ -1,5 +1,6 @@
 <template>
   <div
+    :id="'region-' + destination.id"
     class="destination"
     :class="{ 'destination--last': isLast }"
     :style="{ backgroundImage: `url(${destination.bgImage})` }"

@@ -9,12 +9,12 @@
       </div>
       <div class="detail-hero-cta">
         <span class="detail-price">ab 500 € p.P.</span>
-        <a href="/kontakt" class="detail-book-btn">Jetzt buchen</a>
+        <a href="/#/kontakt" class="detail-book-btn">Jetzt buchen</a>
       </div>
     </section>
 
     <section class="detail-body">
-      <p class="detail-intro">Erleben Sie den Königstag in Breda – das größte orangefarbene Fest der Niederlande. Straßenfeste, Livemusik, Flohmärkte und eine ausgelassene Stimmung in der ganzen Stadt machen diesen Tag unvergesslich.</p>
+      <p class="detail-intro">Feiern Sie den Königstag in Breda. Straßenfeste, Livemusik, Flohmärkte und eine ausgelassene Stimmung in der ganzen Stadt machen diesen Tag unvergesslich.</p>
       <div class="detail-grid">
         <div class="detail-highlights">
           <h2>Inkludierte Leistungen</h2>

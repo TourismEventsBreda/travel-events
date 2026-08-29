@@ -5,15 +5,31 @@
       <div class="detail-hero-overlay"></div>
       <SiteNav :logo="site.logo" :langLabel="site.langLabel" />
       <div class="detail-hero-content">
-        <router-link to="/reiseziele" class="detail-region">{{ detail.region }}</router-link>
+        <router-link :to="regionLink" class="detail-region">{{ detail.region }}</router-link>
         <h1>{{ detail.title }}</h1>
       </div>
     </section>
 
     <!-- Inhalt -->
-    <section class="detail-body">
+    <section class="detail-body detail-body-intro">
       <p class="detail-intro">{{ detail.intro }}</p>
+    </section>
 
+    <TravelCategories :data="detailCategories" />
+
+    <section v-if="detail.description" class="detail-description">
+      <div class="desc-layout" :class="{ 'has-image': detail.descriptionImage }">
+        <div v-if="detail.descriptionImage" class="desc-image">
+          <img :src="'/' + detail.descriptionImage" alt="Erlebe Breda" />
+        </div>
+        <div class="desc-text">
+          <h2>Erlebe Breda</h2>
+          <p v-for="(para, i) in detail.description" :key="i">{{ para }}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-body">
       <div class="detail-grid">
         <div class="detail-highlights">
           <h2>Highlights</h2>
@@ -34,7 +50,7 @@
       </div>
     </section>
 
-    <TravelCategories :data="detailCategories" />
+    <TravelCategories v-if="detail.combiCategories" :data="detailCombiCategories" />
 
     <AppFooter />
   </div>
@@ -52,12 +68,24 @@ import AppFooter from '../components/AppFooter.vue'
 
 const route = useRoute()
 const detail = computed(() => details[route.params.slug] || { title: 'Nicht gefunden' })
+const regionId = computed(() => {
+  const regionMap = { 'Europa': 'europa', 'Asien': 'asien', 'Ozeanien': 'ozeanien' }
+  return regionMap[detail.value.region] || ''
+})
+const regionLink = computed(() => regionId.value ? { path: '/', query: { region: regionId.value } } : '/reiseziele')
 const detailCategories = computed(() => {
   const d = detail.value
   if (d.categories && d.categories.length) {
-    return { eyebrow: 'Reisekategorie', title: 'Wie mögen Sie Ihre Reise am liebsten?', categories: d.categories }
+    return { eyebrow: '', title: 'Unsere Reisen', categories: d.categories }
   }
   return travelCategories
+})
+const detailCombiCategories = computed(() => {
+  const d = detail.value
+  if (d.combiCategories && d.combiCategories.length) {
+    return { eyebrow: '', title: 'Unsere Kombireisen', categories: d.combiCategories }
+  }
+  return null
 })
 </script>
 
@@ -132,8 +160,50 @@ const detailCategories = computed(() => {
 .detail-intro {
   font-size: 22px;
   line-height: 1.6;
-  margin-bottom: 60px;
+  margin-bottom: 0;
   max-width: 800px;
+}
+
+.detail-body-intro {
+  padding-bottom: 20px;
+}
+
+.detail-description {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 20px 90px 40px;
+}
+
+.desc-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.desc-layout.has-image {
+  grid-template-columns: 380px 1fr;
+}
+
+.desc-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  display: block;
+}
+
+.desc-text h2 {
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 24px;
+  color: var(--color-text);
+}
+
+.desc-text p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: rgba(255, 248, 232, 0.85);
+  margin-bottom: 16px;
 }
 
 .detail-grid {

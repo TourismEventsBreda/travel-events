@@ -94,7 +94,8 @@ const routes = [
 const router = createRouter({
   history: createWebHashHistory(),
   routes,
-  scrollBehavior() {
+  scrollBehavior(to) {
+    if (to.query.region) return false
     return { top: 0, behavior: 'instant' }
   }
 })

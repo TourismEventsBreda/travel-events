@@ -30,6 +30,8 @@
 </template>
 
 <script setup>
+import { onMounted, nextTick } from 'vue'
+import { useRoute } from 'vue-router'
 import site from '../data/site.json'
 import experiences from '../data/experiences.json'
 import destinations from '../data/destinations.json'
@@ -44,4 +46,19 @@ import CTASection from '../components/CTASection.vue'
 import NewsletterSection from '../components/NewsletterSection.vue'
 import TravelCategories from '../components/TravelCategories.vue'
 import AppFooter from '../components/AppFooter.vue'
+
+const route = useRoute()
+onMounted(() => {
+  const region = route.query.region
+  if (region) {
+    nextTick(() => {
+      requestAnimationFrame(() => {
+        const el = document.getElementById('region-' + region)
+        if (el) {
+          el.scrollIntoView({ behavior: 'instant', block: 'center' })
+        }
+      })
+    })
+  }
+})
 </script>

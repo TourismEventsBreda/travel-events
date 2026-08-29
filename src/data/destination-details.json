@@ -3,7 +3,15 @@
     "title": "Breda, Niederlande",
     "region": "Europa",
     "image": "breda.jpg",
-    "intro": "Breda – die Perle Nordbrabants – vereint königliche Geschichte mit jungem, kreativem Flair. Schlendern Sie durch die mittelalterlichen Gassen, entdecken Sie versteckte Innenhöfe und genießen Sie das burgundische Lebensgefühl.",
+    "intro": "Breda – die Perle Nordbrabants – vereint königliche Geschichte mit jungem, kreativem Flair. Schlendern Sie durch die Gassen, entdecken Sie versteckte Innenhöfe und genießen Sie das burgundische Lebensgefühl.",
+    "descriptionImage": "Photos/A1.jfif",
+    "description": [
+      "Breda zählt zu den schönsten und lebendigsten Städten der Niederlande. Die historische Stadt in der Provinz Nordbrabant verbindet jahrhundertealte Geschichte mit modernem Lifestyle, gemütlichen Straßencafés und einer außergewöhnlich herzlichen Atmosphäre. Nicht ohne Grund gilt Breda als eine der gastfreundlichsten Städte des Landes.",
+      "Die historische Altstadt lädt mit ihren verwinkelten Gassen, kleinen Boutiquen und der beeindruckenden Grote Kerk zum Flanieren ein. Rund um den Grote Markt genießen Besucher das typisch niederländische Lebensgefühl in den zahlreichen Cafés und Restaurants mit sonnigen Terrassen. Wer Kunst liebt, sollte die Blind Walls Gallery entdecken – ein einzigartiges Freiluftmuseum mit beeindruckenden Wandgemälden, die die Geschichten der Stadt erzählen.",
+      "Doch Breda bietet weit mehr als Kultur und Geschichte. Die Stadt ist von viel Grün umgeben und trägt den Titel \u201eNational Park City\u201c. Parks, Wasserwege und der nahegelegene Mastbos – einer der ältesten Wälder der Niederlande – machen Breda auch für Naturliebhaber zu einem attraktiven Reiseziel. Bootsfahrten auf den Grachten, Fahrradtouren oder entspannte Spaziergänge gehören hier ebenso zum perfekten Städtetrip wie ausgedehnte Shoppingtouren durch die abwechslungsreiche Innenstadt.",
+      "Kulinarisch hat Breda ebenfalls einiges zu bieten. Von gemütlichen Brasserien über moderne Food-Hotspots bis hin zu gehobenen Restaurants – die Stadt ist bekannt für ihre vielfältige Gastronomie und ihre entspannte Terrassenkultur. Am Abend sorgen Bars, Veranstaltungen und kulturelle Angebote für ein lebendiges Flair, das Breda zu jeder Jahreszeit zu einem beliebten Reiseziel macht.",
+      "Ob für ein Wochenende, eine Städtereise oder als Ausgangspunkt für Ausflüge durch Nordbrabant – Breda begeistert mit einer gelungenen Mischung aus Geschichte, Kultur, Natur und niederländischer Lebensfreude. Entdecken Sie auf dieser Seite unsere sorgfältig ausgewählten Reisen nach Breda und erleben Sie eine Stadt, die Tradition und Moderne auf einzigartige Weise verbindet."
+    ],
     "highlights": [
       "Grote Kerk – die imposante Liebfrauenkirche mit ihrem 97 Meter hohen Turm",
       "Begijnhof – einer der besterhaltenen Beginenhöfe Flanderns",
@@ -14,10 +22,16 @@
     "bestTime": "April bis Oktober für milde Temperaturen und lebendige Terrassenkultur.",
     "tip": "Probieren Sie unbedingt die lokale Spezialität: ein ‚Bredaas Bier' in einer der vielen Brauereien der Stadt.",
     "categories": [
-      { "title": "Königstag", "image": "staedtetrip.jpg", "description": "Erlebe den Königstag in Breda – mit Straßenfesten, Livemusik und orangefarbener Stimmung in der ganzen Stadt.", "slug": "/breda/koenigstag" },
-      { "title": "Jazz Festival", "image": "gruppenreisen.jpg", "description": "Genießen Sie Weltklasse-Jazz beim jährlichen Breda Jazz Festival in historischer Altstadt-Kulisse.", "slug": "/breda/jazz-festival" },
-      { "title": "NAC", "image": "adrenalin.jpg", "description": "Erleben Sie die Leidenschaft des Fußballs – ein Heimspiel von NAC Breda im Rat Verlegh Stadion.", "slug": "/breda/nac" },
-      { "title": "Wochenendtrip", "image": "incentive.jpg", "description": "Das perfekte Wochenende: Mittelalter-Flair, Burgundische Küche und lebendige Terrassenkultur.", "slug": "/breda/wochenendtrip" }
+      { "title": "Wochenendtrip", "image": "incentive.jpg", "description": "Das perfekte Wochenende: Charmante Altstadt, burgundische Küche und lebendige Terrassenkultur.", "slug": "/breda/wochenendtrip" },
+      { "title": "Königstag", "image": "staedtetrip.jpg", "description": "Erleben Sie den Königstag in Breda – mit Straßenfesten, Livemusik und orangefarbener Feststimmung in der ganzen Stadt.", "slug": "/breda/koenigstag" },
+      { "title": "NAC", "image": "adrenalin.jpg", "description": "Echte Fußballleidenschaft macht jedes Heimspiel von NAC Breda zu einem Highlight für Fußballfans.", "slug": "/breda/nac" },
+      { "title": "Jazz Festival", "image": "gruppenreisen.jpg", "description": "Genießen Sie Weltklasse-Jazz beim jährlichen Breda Jazz Festival in historischer Altstadt-Kulisse.", "slug": "/breda/jazz-festival" }
+    ],
+    "combiCategories": [
+      { "title": "Breda & Amsterdam", "image": "staedtetrip.jpg", "description": "Kombinieren Sie das charmante Breda mit der pulsierenden Hauptstadt Amsterdam – zwei Städte, zwei Welten." },
+      { "title": "Breda & Rotterdam", "image": "gruppenreisen.jpg", "description": "Architektur, Kultur und Hafenflair – Breda und Rotterdam ergänzen sich perfekt für eine abwechslungsreiche Städtereise." },
+      { "title": "Breda & Antwerpen", "image": "adrenalin.jpg", "description": "Nur eine Stunde trennt Breda von der belgischen Modestadt Antwerpen – ideal für einen grenzüberschreitenden Kurztrip." },
+      { "title": "Nordbrabant Rundreise", "image": "incentive.jpg", "description": "Entdecken Sie die gesamte Provinz Nordbrabant mit Breda als Ausgangspunkt – von Natur bis Kultur." }
     ]
   },
   "ludwigsburg-deutschland": {

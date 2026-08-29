@@ -9,7 +9,7 @@
       </div>
       <div class="detail-hero-cta">
         <span class="detail-price">ab 920 € p.P.</span>
-        <a href="/kontakt" class="detail-book-btn">Jetzt buchen</a>
+        <a href="/#/kontakt" class="detail-book-btn">Jetzt buchen</a>
       </div>
     </section>
     <section class="detail-body">
